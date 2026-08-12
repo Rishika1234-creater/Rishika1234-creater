@@ -62,7 +62,7 @@ const rishika = {
 </p>
 
 <p align="center">
-✨ Currently at 155 contributions and growing every day 🚀
+✨ Currently at 168 contributions and growing every day 🚀
 </p>
 
 ---
