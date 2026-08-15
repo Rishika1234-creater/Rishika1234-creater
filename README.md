@@ -17,7 +17,7 @@ const rishika = {
     code: ["Java", "JavaScript", "C++"],
     learning: ["DSA", "Backend", "AI"],
     interests: ["Web Development", "Problem Solving"],
-    currentlyWorkingOn: "Improving coding skills daily 🚀",
+    currentlyWorkingOn: "Improving coding skills daily ",
 }
 ```
 
@@ -62,7 +62,7 @@ const rishika = {
 </p>
 
 <p align="center">
-✨ Currently at 169 contributions and growing every day 🚀
+✨ Currently at 170 contributions and growing every day 🚀
 </p>
 
 ---
