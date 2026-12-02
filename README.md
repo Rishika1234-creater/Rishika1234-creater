@@ -76,7 +76,8 @@ const rishika = {
 - ✨ Random Quote Generator  
 - ✨ My DSA Practice  
 - ✨ Mini Social Post App
--  ✨Context Aware AI Assistant 
+-  ✨Context Aware AI Assistant
+- ✨MultiModel Research Copilot 
 
 ---
 
